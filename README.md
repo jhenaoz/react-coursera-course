@@ -21,3 +21,5 @@ React version 16 with the new algorithm called fiber, which is a reimplementatio
 ![alt text](Resources/4.%20react%20works.png)
 
 ![alt text](Resources/5.%20react%20compiler.png) use memoization to avoid unnecessary re-renders, its a process that stores the results of expensive function calls and returns the cached result when the same inputs occur again.
+
+![alt text](Resources/6%20vite%20setup.png.png) 
